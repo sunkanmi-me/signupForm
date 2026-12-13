@@ -49,7 +49,7 @@ aside footer{
    margin-bottom: 0.5rem;
 }
 
-header{
+aside header{
     background-color: rgb(135, 206, 235,0.15);
     width: 100%;
     margin-top: 5rem;
@@ -72,3 +72,6 @@ footer > a  span{
         color: white;
     }
 }
+
+
+/*styling the main and form section  here*/

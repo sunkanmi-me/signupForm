@@ -18,10 +18,48 @@
         </footer>
 	</aside>
 	<main>
-	    <h1>This is not a real online service! However, if it were one, this would be a pretty cool sign-up page. So come on, sign up.</h1>
-		<h2>You know you want to.</h2>
-	    <form action="#"></form>
-	</main>
-	
+	   <section>
+			<h1>This is not a real online service! However, if it were one, this would be a pretty cool sign-up page. So come on, sign up.</h1>
+	 	    <h2>You know you want to.</h2>
+		</section>
+	    <form action="#">
+        	<fieldset>
+                <span>Let's do this!</span>
+            	<div>
+        		    <p>
+        			    <label for="firstName">FIRST NAME</label>
+        			    <input type="text" name="firstName" id="firstname">
+        			</p>
+        			<p>
+        			    <label for="lastName">LAST NAME</label>
+        			    <input type="text" id="lastName" name="lastname">
+        			</p>
+        		</div>
+    			<div>
+        			<p>
+        			    <label for="email">EMAIL</label>
+        				<input type="email" id="email" name="email">
+        			</p>
+        			<p>
+            			<label for="phoneNumber">PHONE NUMBER</label>
+            			<input type="tel" id="phoneNumber" name="phone"  pattern="[0-9+ -]{10,15}" >
+        			</p>
+    			</div>
+    			<div>
+    			    <p>
+    					<label for="password">PASSWORD</label>
+    					<input type="password" id="password">
+    				</p>
+    				<p>
+                		<label for="confirmPassword">CONFIRM PASSWORD</label>
+                       	<input type="password" id="confirmPassword">
+                	</p>
+    			</div>
+            </fieldset>
+            <button>Create Account</button>
+            <p>Already have an account? <a href="#">Log in</a></p>
+		</form>
+		<footer>Made by <a href="https://www.sunkanmi.com/">sunkanmi</a></footer>
+	</main>	
 </body>
 </html>
