@@ -22,13 +22,13 @@
 			<h1>This is not a real online service! However, if it were one, this would be a pretty cool sign-up page. So come on, sign up.</h1>
 	 	    <h2>You know you want to.</h2>
 		</section>
-	    <form action="#">
+	    <form>
         	<fieldset>
                 <span>Let's do this!</span>
             	<div>
         		    <p>
         			    <label for="firstName">FIRST NAME</label>
-        			    <input type="text" name="firstName" id="firstname">
+        			    <input type="text" name="firstName" id="firstName" required>
         			</p>
         			<p>
         			    <label for="lastName">LAST NAME</label>
@@ -38,25 +38,41 @@
     			<div>
         			<p>
         			    <label for="email">EMAIL</label>
-        				<input type="email" id="email" name="email">
+        				<input type="email" id="email" name="email" required>
         			</p>
         			<p>
             			<label for="phoneNumber">PHONE NUMBER</label>
-            			<input type="tel" id="phoneNumber" name="phone"  pattern="[0-9+ -]{10,15}" >
+            			<input type="tel" 
+                          id="phoneNumber" 
+                          name="phone"
+                          pattern="\+?[0-9]+"
+                          title="Enter an international phone number starting with +, followed by 8–15 digits. "
+                        >
         			</p>
     			</div>
     			<div>
     			    <p>
     					<label for="password">PASSWORD</label>
-    					<input type="password" id="password">
+    					<input 
+                            type="password" 
+                            id="password"
+                            pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[@#$%]).{8,12}"
+                            title="Must contain 8–12 characters, an uppercase letter, a lowercase letter, a number, and a special character."
+                            required
+                        >
     				</p>
     				<p>
                 		<label for="confirmPassword">CONFIRM PASSWORD</label>
-                       	<input type="password" id="confirmPassword">
+                       	<input type="password" 
+                            id="confirmPassword"
+                            pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[@#$%]).{8,12}"
+                            title="Must contain 8–12 characters, an uppercase letter, a lowercase letter, a number, and a special character."
+                            required
+                        >
                 	</p>
     			</div>
             </fieldset>
-            <button>Create Account</button>
+            <button  type="submit">Create Account</button>
             <p>Already have an account? <a href="#">Log in</a></p>
 		</form>
 		<footer>Made by <a href="https://www.sunkanmi.com/">sunkanmi</a></footer>
